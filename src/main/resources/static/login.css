@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font: 16px/1.5 Arial, sans-serif;
+    background: linear-gradient(135deg, #dcecf7, #f5fbff);
+    color: #153552;
+}
+main {
+    width: 940px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 24px 65px #133d6021;
+}
+.photo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 42px;
+    color: white;
+    background: linear-gradient(#0b284361, transparent 40%, #062340eb), url('/images/hotel.jpg') center / cover;
+}
+a { color: white; text-decoration: none; }
+a:hover { text-decoration: underline; }
+form { padding: 68px 52px; }
+small { font-size: 11px; font-weight: bold; letter-spacing: 3px; color: #23748b; }
+.photo small { color: #c4f1ff; }
+h1, h2 { font: 46px Georgia, serif; margin: 10px 0; }
+h1 { font-size: 50px; }
+p { margin: 0 0 32px; color: #526c80; }
+label { display: block; margin: 19px 0 7px; font-size: 14px; }
+input, button { width: 100%; padding: 14px; font: inherit; border: 1px solid #bfd4e3; border-radius: 8px; }
+input:focus { outline: 2px solid #3188aa; }
+button { color: white; background: #175880; border: none; cursor: pointer; }
+button:hover { background: #123b60; }
+button:disabled { opacity: .55; }
+#message { margin: 14px 0; color: #a22e3a; font-size: 14px; min-height: 20px; }

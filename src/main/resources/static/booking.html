@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SilkRoad Hotel | Reservations</title><link rel="stylesheet" href="/style.css?v=5"></head>
+<body><header><b><a href="/">SilkRoad Hotel</a></b><a href="/admin.html">Admin login ↗</a></header>
+<div class="bookingHero"><small>RESERVATIONS</small><h1>Book your stay</h1><div>Choose your dates and room. Pay at reception.</div></div>
+<form id="search">
+<label>Check in<input name="arrival" type="date" required></label>
+<label>Check out<input name="departure" type="date" required></label>
+<label>Guests<input name="party" type="number" value="2" required min="1"></label>
+<label>Room type<select name="type"><option value="">All rooms</option><option value="STANDARD">Standard</option><option value="DELUXE">Deluxe</option><option value="SUITE">Suite</option></select></label><button>Check availability</button></form>
+<output id="notice" aria-live="polite">Loading available rooms…</output><noscript>Enable JavaScript to search for rooms.</noscript><section id="results"></section>
+<form id="reserve" hidden>
+<aside><h2 id="summary"></h2><div id="extras"></div><b id="total"></b></aside>
+<label>Full name<input required maxlength="80" name="name"></label>
+<label>Phone<input required name="phone" type="tel" minlength="7" maxlength="25"></label>
+<button>Confirm booking</button></form>
+<script src="/common.js"></script><script src="/customer.js"></script></body></html>

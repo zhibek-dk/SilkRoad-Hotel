@@ -1,0 +1,54 @@
+header nav button, #refresh, button[type=reset], .secondary {
+    color: #175880;
+    background: #e1f1f8;
+}
+header nav button { margin-left: 30px; }
+.banner {
+    background: linear-gradient(90deg,#082947f5,#183f63a6,transparent),url('/images/hotel.jpg') center 58% / cover;
+    padding: 30px 44px;
+    border-radius: 16px;
+    color: white;
+}
+.banner small { color: #b9eafa; letter-spacing: 3px; }
+.banner h1 { margin: 2px 0; font-size: 50px; }
+.stats, .filters, .tabs { display: flex; gap: 16px; margin: 18px 0; }
+.stats div {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border: 1px solid #d4e4ed;
+    color: #47637d;
+    border-radius: 12px;
+    padding: 18px 24px;
+}
+.stats strong { font: 34px Georgia; color: #15486f; }
+.tabs { gap: 4px; }
+.tabs button { color: #4e6782; background: transparent; border-bottom: 3px solid transparent; border-radius: 0; }
+.tabs button[aria-pressed=true] { color: #063654; border-color: #1587a8; }
+.filters #lookup { width: 370px; }
+.filters select { width: 200px; }
+#history { display: block; }
+#history article {
+    display: grid;
+    grid-template-columns: 1.3fr 1.4fr 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+#history small, #history b { display: block; }
+#history b { margin: 5px 0; }
+#history article div:last-child { text-align: right; }
+#inventory h3 { font-size: 24px; margin: 10px 0; }
+#inventory article { padding: 22px; }
+#inventory img { margin: -22px -22px 18px; width: calc(100% + 44px); height: 152px; }
+#inventory button, #history button { font-size: 14px; padding: 10px 13px; }
+button.danger { background: #fcebef; color: #953649; }
+button:hover { filter: brightness(.93); }
+.badge { padding: 5px 10px; background: #e1f6f2; color: #14665f; border-radius: 16px; font-size: 13px; }
+.muted { color: #516477; background: #e9eff5; }
+#status { color: #96334a; }
+#editor label { min-width: 120px; }
+.empty { padding: 44px; text-align: center; background: white; color: #506b86; border-radius: 14px; }

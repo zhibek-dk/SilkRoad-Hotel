@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SilkRoad Hotel | Reception</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<header>
+    <a class="brand" href="/">SilkRoad Hotel</a>
+    <nav>
+        <a href="/">Customer view ↗</a>
+        <button id="logout">Sign out</button>
+    </nav>
+</header>
+<main>
+    <div class="banner">
+        <small>ADMIN &nbsp; / &nbsp; FRONT DESK</small>
+        <h1>Reception</h1>
+        <div id="today"></div>
+    </div>
+    <div class="stats">
+        <div>Arrivals today <strong id="arrivals">–</strong></div>
+        <div>Staying tonight <strong id="occupied">–</strong></div>
+        <div>Rooms to clean <strong id="dirty">–</strong></div>
+        <div>Total rooms <strong id="count">–</strong></div>
+    </div>
+    <div class="line">
+        <div class="tabs">
+            <button id="showStays" aria-pressed="true">Reservations</button>
+            <button id="showRooms" aria-pressed="false">Rooms &amp; housekeeping</button>
+        </div>
+        <button id="refresh">↻ Refresh</button>
+    </div>
+    <output id="status" role="status"></output>
+    <div id="staysPanel">
+        <div class="filters">
+            <input id="lookup" placeholder="Search guest, room or reference" aria-label="Search reservations">
+            <select id="filter" aria-label="Reservation filter">
+                <option>All reservations</option>
+                <option>Arrivals today</option>
+                <option>Upcoming</option>
+                <option>In house</option>
+                <option>Completed</option>
+                <option>Cancelled</option>
+            </select>
+        </div>
+        <section id="history"></section>
+    </div>
+    <div id="roomsPanel" hidden>
+        <h2 id="editorTitle">New room</h2>
+        <form id="editor">
+            <label>Room number<input name="roomNumber" type="number" min="1" required></label>
+            <label>Floor<input name="floor" type="number" value="1" required></label>
+            <label>Room type<select name="roomType"><option>STANDARD</option><option>DELUXE</option><option>SUITE</option></select></label>
+            <label>Capacity<input name="capacity" type="number" min="1" required></label>
+            <label>Nightly rate ($)<input name="price" type="number" min=".01" step=".01" required></label>
+            <label><input type="checkbox" name="availability" checked> Open for bookings</label>
+            <button id="save">Add room</button>
+            <button type="reset">Clear</button>
+        </form>
+        <section id="inventory"></section>
+    </div>
+</main>
+<script src="/common.js"></script>
+<script src="/admin.js"></script>
+</body>
+</html>
