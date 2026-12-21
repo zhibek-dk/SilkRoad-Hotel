@@ -13,7 +13,7 @@ public class HotelRoom implements Bookable, Cleanable {
     private boolean availability = true;
 
     private boolean clean = true;
-    // Applies to the stay represented by this object. PostgreSQL stores the dates.
+
     private boolean booked;
 
     public HotelRoom() {}
